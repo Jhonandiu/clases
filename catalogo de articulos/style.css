@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(255, 232, 208);
+    color: rgb(255, 145, 0);
+    height: 100vh;
+     display: flex;
+     gap: 20px;
+  justify-content: center;
+  align-items: center;
+
+}
+.Card {
+    background-color: rgb(255, 219, 173);
+    color:rgb(255, 140, 0);
+    width: 450px;
+    padding: 20px;
+    border-radius: 30px ;
+}
+.Card2 {
+    background-color: rgb(255, 219, 173);
+    color:rgb(255, 140, 0);
+    width: 450px;
+    padding: 20px;
+    border-radius: 30px ;
+}
+.Card3 {
+    background-color: rgb(255, 219, 173);
+    color:rgb(255, 140, 0);
+    width: 450px;
+    padding: 20px;
+    border-radius: 30px ;
+    
+}
+.Card4 {
+    background-color: rgb(255, 219, 173);
+    color:rgb(255, 140, 0);
+    width: 450px;
+    padding: 20px;
+    border-radius: 30px ;
+}
+
+.info {
+    
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    text-align: center;
+}
