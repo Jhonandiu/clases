@@ -1,0 +1,24 @@
+body{
+    background-color: rgb(31, 30, 86);
+      color: rgb(255, 238, 0);
+    
+}
+
+  
+
+.galery-one{
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+
+}
+
+.galery-two{
+display :grid;
+grid-template-columns: repeat(3, 1fr);
+
+}
+
+.galery-three{
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+}
